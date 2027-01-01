@@ -1,4 +1,4 @@
-﻿
+
 using BlueprintCore.Blueprints.Configurators.UnitLogic.Buffs;
 using BlueprintCore.Blueprints.CustomConfigurators.UnitLogic.Buffs;
 using Kingmaker.Designers.Mechanics.Buffs;
@@ -54,7 +54,7 @@ namespace HydraShifterMod.Systems.Blueprints
     prefabFemale: "b4b64be1ff38b2d44a48e58e9ac3a75d",
     enterTransition: enterTransition,
     exitTransition: exitTransition,
-    size: Size.Medium)
+    size: Size.Tiny)
 
 
 
