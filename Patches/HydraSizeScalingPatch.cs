@@ -1,14 +1,19 @@
-﻿using System;
 using HarmonyLib;
 using Kingmaker.EntitySystem.Entities;
 using Kingmaker.View;
+using System;
+using UnityEngine;
+using Kingmaker.Enums;
+
+
 
 namespace HydraShifterMod.Systems.Patches
 {
     [HarmonyPatch(typeof(UnitEntityView), nameof(UnitEntityView.GetSizeScale), new Type[0])]
     public static class HydraSizeScalingPatch
     {
-        private const float ModelScale = 1.5f;
+        private const Size HydraModelNativeSize = Size.Medium;
+       
 
         private const string TestBuffGuid =
             "d6a82c317e944f569b128c3f5a1e7042";
@@ -45,7 +50,7 @@ namespace HydraShifterMod.Systems.Patches
                 StringComparison.OrdinalIgnoreCase))
                 return;
 
-            __result *= ModelScale;
+            __result *= 0.25f;
             Main.Log?.Invoke(
     $"[Hydra Size Scaling] Applied visual scale: {__result:F3}");
         }
