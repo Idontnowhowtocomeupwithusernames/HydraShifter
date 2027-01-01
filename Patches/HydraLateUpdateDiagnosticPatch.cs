@@ -1,4 +1,4 @@
-﻿
+
 using HarmonyLib;
 using Kingmaker.EntitySystem.Entities;
 using Kingmaker.View;
@@ -73,7 +73,22 @@ namespace HydraShifterMod.Systems.Patches
                     SizeScale = __instance.GetSizeScale(),
                     DisableSizeScaling = __instance.DisableSizeScaling,
                     DoNotAdjustScale = __instance.DoNotAdjustScale
+
                 };
+                if (__instance.DoNotAdjustScale)
+                {
+                    Main.Log?.Invoke(
+                        $"[Hydra Transition Diagnostic] " +
+                        $"DoNotAdjustScale is still TRUE. " +
+                        $"Transform={__instance.transform.localScale}");
+                }
+                else
+                {
+                    Main.Log?.Invoke(
+                        $"[Hydra Transition Diagnostic] " +
+                        $"DoNotAdjustScale is FALSE. " +
+                        $"Transform={__instance.transform.localScale}");
+                }
 
                 int viewId = __instance.GetInstanceID();
 
