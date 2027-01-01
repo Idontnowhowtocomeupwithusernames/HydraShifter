@@ -1,0 +1,9 @@
+﻿{
+	"Id": "HydraShifterMod",
+	"DisplayName": "Hydra Shifter",
+	"Author": "Mod Author",
+	"Version": "1.0.0",
+	"ManagerVersion": "0.32.4",
+	"EntryMethod": "HydraShifterMod.Main.Load",
+	"AssemblyName": "HydraShifterMod.dll"
+}

@@ -1,0 +1,33 @@
+[
+  {
+    "Key": "HydraBite.Name",
+    "ProcessTemplates": false,
+    "enGB": "Hydra Bite"
+  },
+  {
+    "Key": "HydraBite.Description",
+    "ProcessTemplates": false,
+    "enGB": "At will, a Hydra Shifter can grow her large serpentine fangs as a swift action, replacing her unarmed attacks with a Hydra Bite. Her bite initially deals 1d4 damage. As she gains levels, the damage and ability to bypass damage reduction improve. At 3rd level, her bite bypasses DR magic, cold iron and silver; at 7th level its damage increases to 1d6, at 11th to 1d8, and at 13th to 1d10. At 17th level, its critical multiplier increases to ×3. Finally, at 19th level, her bite bypasses DR adamantine and DR —."
+  },
+  {
+    "Key": "HydraShifter.Name",
+    "ProcessTemplates": false,
+    "enGB": "Hydra Shifter"
+  },
+  {
+    "Key": "HydraShifter.Description",
+    "ProcessTemplates": false,
+    "enGB": "A Shifter whose abilities have been transformed by the blood of a hydra."
+  },
+  {
+    "Key": "HydraMinorAspect.Name",
+    "ProcessTemplates": false,
+    "enGB": "Hydra Minor Aspect"
+  },
+  {
+    "Key": "HydraMinorAspect.Description",
+    "ProcessTemplates": false,
+    "enGB": "At 1st level, a Hydra Shifter gains the Hydra Aspect, allowing her to assume her Hydra aspect as a swift action. She can maintain this aspect for 3 + her Shifter level minutes per day, spent in 1-minute increments. At 9th level, she chooses an additional serpentine aspect, with further choices at 14th and 20th level. These additional aspects grant their benefits alongside her Hydra Aspect while it is active."
+  }
+
+]
